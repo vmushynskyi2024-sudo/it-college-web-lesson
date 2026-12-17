@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №3 — Новини НУЛП (CSS Grid + SCSS)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Code+Pro:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="top-dock">
+    <div class="top-dock__bar">
+      <div class="top-dock__brand">
+        <img src="images/lpnu-logo.svg" alt="НУ Львівська політехніка">
+        <span>НУ «Львівська політехніка» · Новини</span>
+      </div>
+      <nav class="top-dock__nav">
+        <a href="../index.html">← До портфоліо</a>
+        <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab3" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="section-head">
+      <h1>Новини університету</h1>
+      <span>LAB 03 · 1 / 2 / 4 cols (SCSS) · Василь Мушинський</span>
+    </div>
+
+    <section class="news-grid" aria-label="Новини університету">
+      <article class="news-card">
+        <div class="news-card__media">
+          <img class="news-card__img" src="images/news_1.jpg" alt="Новина 1">
+          <span class="news-card__pill">Інновації</span>
+        </div>
+        <div class="news-card__body">
+          <span class="news-card__date">18.09.2026 · 23:05</span>
+          <h3 class="news-card__title">Студентські розробки у сфері вебтехнологій відзначено на осінньому огляді проєктів</h3>
+          <span class="news-card__more">Детальніше →</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card__media">
+          <img class="news-card__img" src="images/news_2.jpg" alt="Новина 2">
+          <span class="news-card__pill">Лабораторії</span>
+        </div>
+        <div class="news-card__body">
+          <span class="news-card__date">18.09.2026 · 16:10</span>
+          <h3 class="news-card__title">Введено в експлуатацію оновлений клас серверної та фронтенд-розробки</h3>
+          <span class="news-card__more">Детальніше →</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card__media">
+          <img class="news-card__img" src="images/news_3.jpg" alt="Новина 3">
+          <span class="news-card__pill">Стажування</span>
+        </div>
+        <div class="news-card__body">
+          <span class="news-card__date">18.09.2026 · 15:33</span>
+          <h3 class="news-card__title">Партнерські ІТ-компанії відкрили зимові набори для студентів комп'ютерних наук</h3>
+          <span class="news-card__more">Детальніше →</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card__media">
+          <img class="news-card__img" src="images/news_4.jpg" alt="Новина 4">
+          <span class="news-card__pill">Erasmus+</span>
+        </div>
+        <div class="news-card__body">
+          <span class="news-card__date">18.09.2026 · 14:26</span>
+          <h3 class="news-card__title">Оголошено конкурс на семестрове навчання у партнерських вишах ЄС</h3>
+          <span class="news-card__more">Детальніше →</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card__media">
+          <img class="news-card__img" src="images/news_5.jpg" alt="Новина 5">
+          <span class="news-card__pill">Кібербезпека</span>
+        </div>
+        <div class="news-card__body">
+          <span class="news-card__date">18.09.2026 · 12:20</span>
+          <h3 class="news-card__title">Практичний семінар із побудови захищених хмарних API-сервісів</h3>
+          <span class="news-card__more">Детальніше →</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card__media">
+          <img class="news-card__img" src="images/news_6.jpg" alt="Новина 6">
+          <span class="news-card__pill">Стартапи</span>
+        </div>
+        <div class="news-card__body">
+          <span class="news-card__date">18.09.2026 · 10:45</span>
+          <h3 class="news-card__title">Студентська команда отримала підтримку на розвиток освітнього вебсервісу</h3>
+          <span class="news-card__more">Детальніше →</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card__media">
+          <img class="news-card__img" src="images/news_7.jpg" alt="Новина 7">
+          <span class="news-card__pill">Мітап</span>
+        </div>
+        <div class="news-card__body">
+          <span class="news-card__date">18.09.2026 · 09:42</span>
+          <h3 class="news-card__title">Відкрита технічна сесія про сучасні фреймворки Angular та Express.js</h3>
+          <span class="news-card__more">Детальніше →</span>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <div class="news-card__media">
+          <img class="news-card__img" src="images/news_8.jpg" alt="Новина 8">
+          <span class="news-card__pill">Кампус</span>
+        </div>
+        <div class="news-card__body">
+          <span class="news-card__date">18.09.2026 · 09:17</span>
+          <h3 class="news-card__title">Оновлення коворкінг-зон для командної проєктної роботи студентів</h3>
+          <span class="news-card__more">Детальніше →</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="foot-bar">
+    <span>Василь Мушинський · КН-310 (ID #15)</span>
+    <a href="../index.html">На головну портфоліо →</a>
+  </footer>
+</body>
+</html>
