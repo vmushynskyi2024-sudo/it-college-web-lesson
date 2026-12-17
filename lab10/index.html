@@ -38,9 +38,9 @@
     <section class="carbon-panel">
       <h2>Тестер HTTP-запитів</h2>
       <div class="host-row">
-        <input id="serverUrl" type="text" value="http://localhost:3000" placeholder="http://localhost:3000 або https://...onrender.com">
+        <input id="serverUrl" type="text" value="https://mushynskyi-web-lab10.onrender.com" placeholder="https://...onrender.com або http://localhost:3000">
+        <button type="button" class="btn-sunset" onclick="setHost('https://mushynskyi-web-lab10.onrender.com')">Render Live</button>
         <button type="button" class="btn-carbon" onclick="setHost('http://localhost:3000')">Локальний</button>
-        <button type="button" class="btn-carbon" onclick="setHost('https://mushynskyi-web-lab10.onrender.com')">Render Cloud</button>
       </div>
 
       <div class="ep-box">
@@ -80,7 +80,13 @@
     </section>
 
     <section class="carbon-panel">
-      <h2>Запуск</h2>
+      <h2>Активний сервіс на Render.com</h2>
+      <p style="margin: 0 0 8px; font-size: 14px;">
+        Публічний сервер: <a href="https://mushynskyi-web-lab10.onrender.com" target="_blank" rel="noopener noreferrer" style="color:var(--amber); font-weight:700;">https://mushynskyi-web-lab10.onrender.com ↗</a>
+      </p>
+      <p style="margin: 0 0 14px; font-size: 14px;">
+        JSON API: <a href="https://mushynskyi-web-lab10.onrender.com/api/v1/todoItem" target="_blank" rel="noopener noreferrer" style="color:var(--mint); font-weight:700;">https://mushynskyi-web-lab10.onrender.com/api/v1/todoItem ↗</a>
+      </p>
       <pre class="code-dark">cd lab10
 npm start
 # http://localhost:3000/api/v1/todoItem</pre>
@@ -112,6 +118,7 @@ npm start
         out.textContent = `Не вдалося підключитися до ${url}\n${err.message}`;
       }
     }
+    window.addEventListener('DOMContentLoaded', () => sendGet('/api/v1/todoItem'));
   </script>
 </body>
 </html>

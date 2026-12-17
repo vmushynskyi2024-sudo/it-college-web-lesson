@@ -16,8 +16,8 @@
 | 07 | Fetch API та інтеграція з MockAPI (`userId: 15`) | [lab7](https://vmushynskyi2024-sudo.github.io/it-college-web-lesson/lab7/) |
 | 08 | TypeScript, Webpack 5 та патерн Repository (`userId: 15`) | [lab8](https://vmushynskyi2024-sudo.github.io/it-college-web-lesson/lab8/) |
 | 09 | Angular 21 SPA Todo List (`userId: 15`) | [lab9](https://vmushynskyi2024-sudo.github.io/it-college-web-lesson/lab9/dist/lab9/browser/) |
-| 10 | HTTP-сервер на Node.js та CORS (`userId: 15`) | [lab10](https://vmushynskyi2024-sudo.github.io/it-college-web-lesson/lab10/) |
-| 11 | CRUD REST API на Express.js та Swagger UI (`userId: 15`) | [lab11](https://vmushynskyi2024-sudo.github.io/it-college-web-lesson/lab11/) |
+| 10 | HTTP-сервер на Node.js та CORS (`userId: 15`) | [lab10](https://vmushynskyi2024-sudo.github.io/it-college-web-lesson/lab10/) · [Render API](https://mushynskyi-web-lab10.onrender.com/api/v1/todoItem) |
+| 11 | CRUD REST API на Express.js та Swagger UI (`userId: 15`) | [lab11](https://vmushynskyi2024-sudo.github.io/it-college-web-lesson/lab11/) · [Swagger UI](https://mushynskyi-web-lab11.onrender.com/api-docs) |
 
 ## Локальний запуск серверних робіт
 
