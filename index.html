@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web-програмування — Василь Мушинський (КН-310)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="dock-wrap">
+    <nav class="pill-dock">
+      <a href="index.html" class="dock-brand">
+        <span class="dock-logo">VM</span>
+        <span class="dock-name">Василь Мушинський</span>
+      </a>
+      <div class="dock-filters" id="dockFilters">
+        <button type="button" class="dock-tab is-active" data-track="all">Усі</button>
+        <button type="button" class="dock-tab" data-track="core">SCSS & JS</button>
+        <button type="button" class="dock-tab" data-track="apps">API / TS / Angular</button>
+        <button type="button" class="dock-tab" data-track="backend">Node & Express</button>
+      </div>
+      <a class="dock-gh" href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </nav>
+  </div>
+
+  <main class="studio-main">
+    <header class="hero-center">
+      <div class="hero-pill">ФКІТ НУ «Львівська політехніка» · КН-310 · ID #15</div>
+      <h1 class="hero-title">Лабораторні роботи з <span>Web-програмування</span></h1>
+      <p class="hero-desc">
+        Хронологія виконання курсу: від адаптивної верстки CSS Grid/SCSS і чистого JavaScript до TypeScript, Angular 21 SPA та власного CRUD REST API на Express.js зі Swagger UI.
+      </p>
+      <div class="hero-stats">
+        <span>Студент: <strong>Василь Мушинський</strong></span>
+        <span>Група: <strong>КН-310</strong></span>
+        <span>Роботи: <strong>03 → 11</strong></span>
+      </div>
+    </header>
+
+    <section class="rail-list" id="railList">
+      <article class="rail-item" data-track="core">
+        <div class="rail-node">03</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind">CSS Grid & SCSS</span></div>
+            <h2>Адаптивна верстка новин університету</h2>
+            <p>Респонсивна сітка 1 / 2 / 4 колонки, карта брейкпоінтів <code>$breakpoints</code> та SCSS-міксин <code>respond-to</code>.</p>
+            <div class="chips">
+              <span class="chip">CSS Grid</span>
+              <span class="chip">SCSS</span>
+              <span class="chip">Responsive</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab3/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab3" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rail-item" data-track="core">
+        <div class="rail-node">04</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind">JavaScript ES6+</span></div>
+            <h2>Функції, рекурсія, замикання та колбеки</h2>
+            <p>Функціональні вирази, стрілочні функції, рекурсивні суми, замикання-фабрики та обробка <code>Set</code> з інтерактивним запуском.</p>
+            <div class="chips">
+              <span class="chip">Functions</span>
+              <span class="chip">Closures</span>
+              <span class="chip">Recursion</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab4/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab4" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rail-item" data-track="core">
+        <div class="rail-node">05</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind">ООП ES6</span></div>
+            <h2>Проєктування ієрархії класів у JavaScript</h2>
+            <p>Модульні класи зі спадкуванням та інкапсуляцією для онлайн-магазину й платформи навчальних курсів.</p>
+            <div class="chips">
+              <span class="chip">ES6 Classes</span>
+              <span class="chip">Inheritance</span>
+              <span class="chip">Modules</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab5/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab5" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rail-item" data-track="core">
+        <div class="rail-node">06</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind">DOM & Events</span></div>
+            <h2>Інтерактивний TODO-список (DOM API)</h2>
+            <p>Додавання, редагування, завершення та видалення завдань через <code>&lt;template&gt;</code>, SVG-спрайт і делегування подій.</p>
+            <div class="chips">
+              <span class="chip">DOM API</span>
+              <span class="chip">Delegation</span>
+              <span class="chip">SVG Sprite</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab6/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab6" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rail-item" data-track="apps">
+        <div class="rail-node">07</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind badge-kind--mint">Fetch API</span></div>
+            <h2>Асинхронна робота з MockAPI</h2>
+            <p>Повний CRUD через <code>fetch()</code> та <code>async/await</code> із прив'язкою до <code>userId: 15</code> і фільтрацією завдань.</p>
+            <div class="chips">
+              <span class="chip">Fetch API</span>
+              <span class="chip">MockAPI</span>
+              <span class="chip">ID #15</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab7/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab7" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rail-item" data-track="apps">
+        <div class="rail-node">08</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind badge-kind--mint">TypeScript</span></div>
+            <h2>TypeScript, Webpack 5 та патерн Repository</h2>
+            <p>Модель <code>Todo</code>, інтерфейс <code>TodoRepository</code>, реалізація <code>ApiTodoRepository</code> та збірка Webpack 5 + SCSS.</p>
+            <div class="chips">
+              <span class="chip">TypeScript</span>
+              <span class="chip">Webpack 5</span>
+              <span class="chip">Repository</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab8/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab8" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rail-item" data-track="apps">
+        <div class="rail-node">09</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind badge-kind--mint">Angular 21</span></div>
+            <h2>SPA-застосунок Todo List на Angular 21</h2>
+            <p>Standalone-компонент, Signals із <code>computed</code>-фільтром, сервіс <code>TodoService</code> на <code>HttpClient</code> + RxJS (ID #15).</p>
+            <div class="chips">
+              <span class="chip">Angular 21</span>
+              <span class="chip">Signals</span>
+              <span class="chip">RxJS</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab9/dist/lab9/browser/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab9" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rail-item rail-item--backend" data-track="backend">
+        <div class="rail-node">10</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind badge-kind--coral">Node.js HTTP</span></div>
+            <h2>Серверний застосунок на чистому Node.js</h2>
+            <p>Вбудований модуль <code>http</code>, ES Modules, заголовки CORS, preflight <code>OPTIONS</code> та JSON-видача для <code>userId: 15</code>.</p>
+            <div class="chips">
+              <span class="chip">Node.js</span>
+              <span class="chip">HTTP</span>
+              <span class="chip">CORS</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab10/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab10" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="rail-item rail-item--backend" data-track="backend">
+        <div class="rail-node">11</div>
+        <div class="rail-card">
+          <div>
+            <div class="rail-meta"><span class="badge-kind badge-kind--coral">Express 5 + Swagger UI</span></div>
+            <h2>Розробка та документування CRUD REST API</h2>
+            <p>Повний набір маршрутів <code>GET / POST / PUT / DELETE</code>, валідація, HTTP-статуси та OpenAPI 3.0 документація за адресою <code>/api-docs</code>.</p>
+            <div class="chips">
+              <span class="chip">Express 5</span>
+              <span class="chip">OpenAPI 3.0</span>
+              <span class="chip">Swagger UI</span>
+              <span class="chip">CRUD</span>
+            </div>
+          </div>
+          <div class="rail-actions">
+            <a href="lab11/index.html" class="btn-sunset">Відкрити →</a>
+            <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab11" target="_blank" rel="noopener noreferrer" class="btn-carbon">Код ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="studio-foot">
+    <span>© 2026 Василь Мушинський · Група КН-310 (ID #15)</span>
+    <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson" target="_blank" rel="noopener noreferrer">github.com/vmushynskyi2024-sudo/it-college-web-lesson ↗</a>
+  </footer>
+
+  <script>
+    const tabs = document.querySelectorAll('#dockFilters .dock-tab');
+    const items = document.querySelectorAll('#railList .rail-item');
+    tabs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabs.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const tr = btn.dataset.track;
+        items.forEach((el) => {
+          el.classList.toggle('is-hidden', tr !== 'all' && el.dataset.track !== tr);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
