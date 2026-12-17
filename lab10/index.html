@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №10 — Node.js HTTP Server</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .host-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+    .host-row input { flex: 1; min-width: 220px; padding: 9px 12px; border: 1px solid var(--border-bright); border-radius: 10px; background: #0b0a0d; color: var(--ink); font-family: var(--font-mono); font-size: 13px; }
+    .ep-box { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 12px 14px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 10px; }
+    .m-tag { display: inline-block; font-family: var(--font-mono); font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 6px; margin-right: 8px; }
+    .m-get { background: var(--mint-soft); color: var(--mint); }
+    .m-opt { background: var(--amber-soft); color: var(--amber); }
+    .ep-path { font-family: var(--font-mono); font-weight: 600; font-size: 13.5px; }
+    .res-wrap { display: none; margin-top: 16px; }
+    .res-wrap.is-on { display: block; }
+  </style>
+</head>
+<body>
+  <div class="dock-wrap">
+    <nav class="pill-dock">
+      <a href="../index.html" class="dock-brand">
+        <span class="dock-logo">VM</span>
+        <span class="dock-name">← Портфоліо</span>
+      </a>
+      <a href="https://github.com/vmushynskyi2024-sudo/it-college-web-lesson/tree/main/lab10" target="_blank" rel="noopener noreferrer" class="dock-gh">Код на GitHub ↗</a>
+    </nav>
+  </div>
+
+  <main class="sub-wrap">
+    <header class="sub-hero">
+      <span class="badge-kind badge-kind--coral">LAB 10 · Node.js HTTP & CORS · Василь Мушинський (КН-310, #15)</span>
+      <h1>Серверний застосунок на Node.js</h1>
+      <p>Автономний HTTP-сервер на базі модуля <code>http</code>, ES Modules, CORS та JSON-ендпоінт <code>/api/v1/todoItem</code>.</p>
+    </header>
+
+    <section class="carbon-panel">
+      <h2>Тестер HTTP-запитів</h2>
+      <div class="host-row">
+        <input id="serverUrl" type="text" value="http://localhost:3000" placeholder="http://localhost:3000 або https://...onrender.com">
+        <button type="button" class="btn-carbon" onclick="setHost('http://localhost:3000')">Локальний</button>
+        <button type="button" class="btn-carbon" onclick="setHost('https://mushynskyi-web-lab10.onrender.com')">Render Cloud</button>
+      </div>
+
+      <div class="ep-box">
+        <div>
+          <span class="m-tag m-get">GET</span>
+          <span class="ep-path">/</span>
+          <span style="color: var(--ink-muted); font-size: 13px; margin-left: 8px;">HTML статус сервера</span>
+        </div>
+        <button type="button" class="btn-sunset" onclick="sendGet('/')">Перевірити →</button>
+      </div>
+
+      <div class="ep-box">
+        <div>
+          <span class="m-tag m-get">GET</span>
+          <span class="ep-path">/api/v1/todoItem</span>
+          <span style="color: var(--ink-muted); font-size: 13px; margin-left: 8px;">JSON-дані завдань (userId: 15)</span>
+        </div>
+        <button type="button" class="btn-sunset" onclick="sendGet('/api/v1/todoItem')">Отримати JSON →</button>
+      </div>
+
+      <div class="ep-box">
+        <div>
+          <span class="m-tag m-opt">OPTIONS</span>
+          <span class="ep-path">/api/v1/todoItem</span>
+          <span style="color: var(--ink-muted); font-size: 13px; margin-left: 8px;">CORS preflight</span>
+        </div>
+        <span class="m-tag m-get">204 No Content</span>
+      </div>
+
+      <div id="resWrap" class="res-wrap">
+        <div style="display:flex; justify-content:space-between; font-size:13px; margin-bottom:6px;">
+          <strong id="stText">Запит...</strong>
+          <span id="msText" style="font-family:var(--font-mono); color:var(--ink-muted);"></span>
+        </div>
+        <pre class="code-dark" id="outData"></pre>
+      </div>
+    </section>
+
+    <section class="carbon-panel">
+      <h2>Запуск</h2>
+      <pre class="code-dark">cd lab10
+npm start
+# http://localhost:3000/api/v1/todoItem</pre>
+    </section>
+  </main>
+
+  <script>
+    function setHost(u) { document.getElementById('serverUrl').value = u; }
+    async function sendGet(path) {
+      const url = document.getElementById('serverUrl').value.trim().replace(/\/$/, '') + path;
+      const wrap = document.getElementById('resWrap');
+      const st = document.getElementById('stText');
+      const ms = document.getElementById('msText');
+      const out = document.getElementById('outData');
+      wrap.classList.add('is-on');
+      st.textContent = `GET ${url}`;
+      out.textContent = 'Завантаження...';
+      const t0 = performance.now();
+      try {
+        const res = await fetch(url);
+        ms.textContent = `${Math.round(performance.now() - t0)} мс · HTTP ${res.status}`;
+        const txt = await res.text();
+        const ct = res.headers.get('content-type') || '';
+        st.textContent = `HTTP ${res.status} (${ct.includes('json') ? 'JSON' : 'HTML'})`;
+        out.textContent = ct.includes('json') ? JSON.stringify(JSON.parse(txt), null, 2) : txt;
+      } catch (err) {
+        ms.textContent = `${Math.round(performance.now() - t0)} мс`;
+        st.textContent = 'Помилка підключення';
+        out.textContent = `Не вдалося підключитися до ${url}\n${err.message}`;
+      }
+    }
+  </script>
+</body>
+</html>
